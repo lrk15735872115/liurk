@@ -1,0 +1,9 @@
+
+config global config
+        option ifname "br-lan"
+        option filter "(tcp or udp) and inbound"
+        option flow_timeout 30
+        option log_level 2
+        option dump_file "/tmp/device_classify.out"
+        option dump_flush 1
+        option enabled 1

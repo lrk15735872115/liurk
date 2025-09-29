@@ -1,0 +1,7 @@
+BUILD_TARGET:=aarch64-linux-gnu
+TOOLCHAIN_DIR:=$(HOME)/tools/$(BUILD_TARGET)
+TOOLCHAIN_PREFIX:=$(TOOLCHAIN_DIR)/usr/bin/aarch64-linux-gnu-
+STAGING_DIR:=$(TOOLCHAIN_DIR)/aarch64-linux-gnu/sysroot
+
+EXTLIBS:=$(STAGING_DIR)/usr
+export STAGING_DIR
